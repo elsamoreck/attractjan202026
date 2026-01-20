@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>21 Secrets That Make Her Chase You</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --red: #E31C25;
+            --red-dark: #B8151C;
+            --black: #0A0A0A;
+            --off-black: #1A1A1A;
+            --off-black-2: #131313;
+            --white: #FFFFFF;
+            --off-white: #F5F5F5;
+            --gray: #888888;
+            --gray-dark: #555555;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            background: var(--black);
+            color: var(--white);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 24px;
+            position: relative;
+            background: var(--black);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at 50% 40%, rgba(227, 28, 37, 0.18) 0%, transparent 55%);
+            pointer-events: none;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.025;
+            pointer-events: none;
+        }
+
+        .hero-badge {
+            background: var(--red);
+            padding: 14px 32px;
+            margin-bottom: 32px;
+            position: relative;
+            z-index: 1;
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        .hero-badge span {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 14px;
+            letter-spacing: 5px;
+            color: var(--white);
+        }
+
+        .hero h1 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(48px, 11vw, 120px);
+            line-height: 0.88;
+            letter-spacing: 3px;
+            margin-bottom: 28px;
+            position: relative;
+            z-index: 1;
+            animation: slideUp 0.7s ease-out 0.1s backwards;
+        }
+
+        .hero h1 .accent {
+            color: var(--red);
+        }
+
+        .hero-sub {
+            font-size: 20px;
+            color: var(--gray);
+            max-width: 560px;
+            position: relative;
+            z-index: 1;
+            animation: fadeIn 0.9s ease-out 0.25s backwards;
+        }
+
+        .scroll-cue {
+            position: absolute;
+            bottom: 50px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .scroll-cue .text {
+            font-size: 10px;
+            letter-spacing: 4px;
+            color: var(--gray-dark);
+        }
+
+        .scroll-cue .line {
+            width: 2px;
+            height: 50px;
+            background: linear-gradient(to bottom, var(--red), transparent);
+        }
+
+        /* Content */
+        .content {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .intro {
+            padding: 100px 0 90px;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+
+        .intro p {
+            font-size: 21px;
+            color: var(--off-white);
+            margin-bottom: 24px;
+        }
+
+        .intro p:first-child::first-letter {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 85px;
+            float: left;
+            line-height: 0.68;
+            margin-right: 16px;
+            margin-top: 16px;
+            color: var(--red);
+        }
+
+        /* Secrets Grid */
+        .secrets-grid {
+            padding: 90px 0;
+        }
+
+        .secret-item {
+            display: flex;
+            gap: 20px;
+            padding: 32px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+
+        .secret-number {
+            width: 50px;
+            height: 50px;
+            background: var(--red);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .secret-number span {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 20px;
+            color: var(--white);
+        }
+
+        .secret-content h3 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 22px;
+            letter-spacing: 1px;
+            color: var(--white);
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .secret-content p {
+            font-size: 16px;
+            color: var(--off-white);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .secret-content em {
+            color: var(--red);
+            font-style: normal;
+            font-weight: 600;
+        }
+
+        /* Bottom Block */
+        .bottom-block {
+            background: var(--red);
+            padding: 85px 50px;
+            margin: 80px -24px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .bottom-block::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.05;
+            pointer-events: none;
+        }
+
+        .bottom-block p {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--white);
+            max-width: 640px;
+            margin: 0 auto;
+            line-height: 1.6;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 90px 0;
+            text-align: center;
+        }
+
+        .cta-content h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 38px;
+            letter-spacing: 2px;
+            color: var(--white);
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        .cta-content p {
+            font-size: 19px;
+            color: var(--off-white);
+            margin: 0;
+        }
+
+        .cta-content strong {
+            color: var(--red);
+            font-weight: 700;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 45px 24px;
+            border-top: 1px solid rgba(255,255,255,0.06);
+            color: var(--gray-dark);
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+
+        /* Animations */
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(8px); }
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .bottom-block {
+                padding: 60px 28px;
+            }
+            
+            .cta-content h2 {
+                font-size: 28px;
+            }
+            
+            .cta-content p {
+                font-size: 17px;
+            }
+
+            .secret-item {
+                gap: 15px;
+            }
+
+            .secret-number {
+                width: 45px;
+                height: 45px;
+            }
+
+            .secret-content h3 {
+                font-size: 19px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="hero-badge">
+            <span>21 GAME-CHANGERS</span>
+        </div>
+        <h1><span class="accent">21 SECRETS</span><br>THAT MAKE HER<br>CHASE YOU</h1>
+        <p class="hero-sub">Stop chasing and start being chased. These 21 secrets flip the dynamic and make you the prize she pursues instead of another guy she ignores.</p>
+        <div class="scroll-cue">
+            <span class="text">DISCOVER</span>
+            <div class="line"></div>
+        </div>
+    </section>
+
+    <div class="content">
+
+        <section class="intro">
+            <p>Most men chase women their entire lives. They pursue, explain, convince, and beg for attention. They're exhausted, frustrated, and wondering why nothing works. Meanwhile, a small percentage of men are being chased—women text them first, initiate plans, and compete for their time. What's the difference?</p>
+            <p>These 21 secrets. They're counterintuitive, uncomfortable, and completely contrary to what you've been told. But they work because they trigger something primal in women—the desire to win what others want and can't easily have. Apply these and you become the man she thinks about constantly, pursues relentlessly, and refuses to lose. This is how you flip the script.</p>
+        </section>
+
+        <div class="secrets-grid">
+
+            <div class="secret-item">
+                <div class="secret-number"><span>01</span></div>
+                <div class="secret-content">
+                    <h3>TEXT HALF AS MUCH AS SHE DOES</h3>
+                    <p>Whoever invests more loses power. When you match or under-text her, <em>she becomes the pursuer trying to maintain connection.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>02</span></div>
+                <div class="secret-content">
+                    <h3>HAVE A LIFE SHE WANTS TO JOIN</h3>
+                    <p>Build career, hobbies, friendships, and goals that exist without her. <em>She wants to be part of something valuable—not become your whole world.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>03</span></div>
+                <div class="secret-content">
+                    <h3>END CONVERSATIONS BEFORE SHE DOES</h3>
+                    <p>Leave at peak energy. Say you have to go. <em>This creates wanting—she's left thinking about you instead of relieved you finally stopped talking.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>04</span></div>
+                <div class="secret-content">
+                    <h3>NEVER APOLOGIZE FOR YOUR STANDARDS</h3>
+                    <p>State what you want without explaining or justifying. <em>Unapologetic boundaries communicate self-respect—and self-respect is magnetic.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>05</span></div>
+                <div class="secret-content">
+                    <h3>TREAT HER LIKE EVERYONE ELSE</h3>
+                    <p>No pedestals. No special treatment for being beautiful. <em>When you're unfazed by her looks, she realizes you have options—and that triggers pursuit.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>06</span></div>
+                <div class="secret-content">
+                    <h3>MAKE HER EARN YOUR APPROVAL</h3>
+                    <p>Don't validate freely. Compliment conditional on genuine merit. <em>People value what they work for—make your approval worth earning.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>07</span></div>
+                <div class="secret-content">
+                    <h3>BE LESS AVAILABLE THAN SHE WANTS</h3>
+                    <p>Full schedule. Busy life. Limited time slots. <em>Scarcity creates value—constant availability destroys it.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>08</span></div>
+                <div class="secret-content">
+                    <h3>WALK AWAY FROM LOW EFFORT</h3>
+                    <p>One-word replies? Go silent. Flaky behavior? Cut contact. <em>Enforcing standards proves your attention is valuable—not desperate.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>09</span></div>
+                <div class="secret-content">
+                    <h3>NEVER SEEK VALIDATION OR REASSURANCE</h3>
+                    <p>Don't ask if she likes you or if things are okay. <em>Assume your value—seeking confirmation proves you don't actually believe it.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>10</span></div>
+                <div class="secret-content">
+                    <h3>CHALLENGE HER PLAYFULLY</h3>
+                    <p>Tease. Disagree. Push back on her claims. <em>Tension creates chemistry—endless agreement creates boredom.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>11</span></div>
+                <div class="secret-content">
+                    <h3>MAINTAIN PHYSICAL FITNESS RUTHLESSLY</h3>
+                    <p>Lean, muscular, well-groomed. Non-negotiable. <em>Physical attraction isn't shallow—it's the foundation everything else builds on.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>12</span></div>
+                <div class="secret-content">
+                    <h3>LEAD DECISIONS WITHOUT ASKING PERMISSION</h3>
+                    <p>Plan the date. Choose the location. Own the direction. <em>Decisive leadership is attractive—constant deferring is weak.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>13</span></div>
+                <div class="secret-content">
+                    <h3>NEVER CANCEL YOUR PRIORITIES FOR HER EARLY ON</h3>
+                    <p>Keep gym sessions, work commitments, friend plans. <em>Men who drop everything signal they have nothing valuable to drop.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>14</span></div>
+                <div class="secret-content">
+                    <h3>STAY CALM WHEN SHE TESTS YOU</h3>
+                    <p>Challenges, pushback, attitude—respond with amused certainty. <em>Passing tests without reacting proves unshakeable confidence.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>15</span></div>
+                <div class="secret-content">
+                    <h3>SHOW ABUNDANCE THROUGH SOCIAL PROOF</h3>
+                    <p>Active social life. Mixed-gender friend groups. <em>Women want men other people want—pre-selection is real and powerful.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>16</span></div>
+                <div class="secret-content">
+                    <h3>PULL BACK WHEN SHE PULLS BACK</h3>
+                    <p>Match her energy. Never chase harder when she withdraws. <em>Mirroring proves you're not desperate—and often makes her reinvest immediately.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>17</span></div>
+                <div class="secret-content">
+                    <h3>KEEP SOME MYSTERY ABOUT YOUR LIFE</h3>
+                    <p>Don't reveal everything. Leave gaps. Create curiosity. <em>Mystery creates intrigue—oversharing creates boredom.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>18</span></div>
+                <div class="secret-content">
+                    <h3>MAKE STATEMENTS NOT QUESTIONS</h3>
+                    <p>Observations over interrogations. Assumptions over asking. <em>Confident assertions demand engagement—boring questions get ignored.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>19</span></div>
+                <div class="secret-content">
+                    <h3>BUILD WEALTH AND SHOW AMBITION</h3>
+                    <p>Career trajectory matters. Financial stability matters. <em>Women are attracted to men moving upward—not stagnant or declining.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>20</span></div>
+                <div class="secret-content">
+                    <h3>NEVER EXPLAIN OR JUSTIFY YOUR CHOICES</h3>
+                    <p>State your position. Own your decisions. <em>Over-explaining signals insecurity—confident men don't need your approval.</em></p>
+                </div>
+            </div>
+
+            <div class="secret-item">
+                <div class="secret-number"><span>21</span></div>
+                <div class="secret-content">
+                    <h3>BELIEVE YOU'RE THE PRIZE—GENUINELY</h3>
+                    <p>Not arrogance. Quiet certainty. You're evaluating her as much as she's evaluating you. <em>This mindset shift changes everything—she feels it instantly.</em></p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="bottom-block">
+            <p>Twenty-one secrets that flip the dynamic from you chasing to her chasing. These aren't tricks—they're mindset shifts and behaviors that communicate high value, abundance, and self-respect. Most men will read this and change nothing. The ones who apply even half of these secrets will see their entire dating life transform. Women will pursue them, text first, compete for their time, and refuse to let them go. This is the difference between being chosen and being chased.</p>
+        </div>
+
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2>Ready to Become the Man Women Chase?</h2>
+                <p>Check the link in my Instagram bio for my <strong>Flirt With Her 2.0</strong> course—the complete system that makes you the prize she pursues relentlessly.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2025 ALL RIGHTS RESERVED</p>
+    </footer>
+
+</body>
+</html>
